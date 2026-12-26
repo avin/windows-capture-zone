@@ -22,7 +22,7 @@ jobs:
     - name: Setup CMake
       uses: lukka/get-cmake@latest
       with:
-        cmakeVersion: 4.1.0
+        cmakeVersion: 4.2.3
         
     - name: Get version from tag
       id: get_version
@@ -33,7 +33,7 @@ jobs:
         echo "Version: $version"
 
     - name: Configure CMake
-      run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+      run: cmake -S . -B build -G "Visual Studio 18 2026" -A x64
       
     - name: Build
       run: cmake --build build --config Release
